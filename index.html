@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bake With Abha – Homemade Cookies & Brownies</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Bake With Abha</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#recipes" class="nav-link">Recipes</a></li>
+        <li><a href="#order" class="nav-link">Order</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HOME PAGE ===================== -->
+  <section class="hero" id="home">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="hero-content fade-in">
+      <span class="hero-eyebrow">✦ Small batch · Made with love ✦</span>
+      <h1 class="hero-title">Bake With Abha</h1>
+      <p class="hero-tagline">Homemade cookies &amp; brownies,<br>baked with love.</p>
+      <div class="hero-buttons">
+        <a href="#recipes" class="btn btn-primary">View Recipes</a>
+        <a href="#order"   class="btn btn-outline">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Hero visual card -->
+    <div class="hero-visual fade-in delay-1">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80"
+             alt="Freshly baked cookies on parchment" class="hero-img" />
+        <div class="hero-badge">🍪 Freshly Baked Daily</div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── Featured Products ── -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Our Favourites</span>
+        <h2 class="section-title">Made to melt your heart</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Card 1 -->
+        <div class="product-card fade-in">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=500&q=80"
+                 alt="Chocolate Chip Cookies" />
+            <span class="product-tag">Bestseller</span>
+          </div>
+          <div class="product-info">
+            <h3>Classic Choco Chip</h3>
+            <p>Golden edges, gooey centres — crisp outside, cloud inside.</p>
+            <span class="product-price">₹180 / dozen</span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card fade-in delay-1">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=500&q=80"
+                 alt="Fudge Brownies" />
+            <span class="product-tag new">New</span>
+          </div>
+          <div class="product-info">
+            <h3>Fudge Brownies</h3>
+            <p>Dense, dark, and dangerously chocolatey. Pure indulgence.</p>
+            <span class="product-price">₹220 / 6 pieces</span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card fade-in delay-2">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500&q=80"
+                 alt="Stuffed Cookies" />
+          </div>
+          <div class="product-info">
+            <h3>Stuffed Nutella Cookies</h3>
+            <p>Surprise centre of Nutella in every single bite. Need we say more?</p>
+            <span class="product-price">₹240 / dozen</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About Section ── -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-img-wrap fade-in">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80"
+             alt="Abha baking in her kitchen" class="about-img" />
+        <div class="about-img-deco"></div>
+      </div>
+      <div class="about-text fade-in delay-1">
+        <span class="section-tag">Hello, I'm Abha ✨</span>
+        <h2 class="section-title">Every bite tells a story</h2>
+        <p>
+          I started baking in my tiny apartment kitchen on weekends — mostly to cure my own cravings.
+          What began as butter-and-sugar experiments quickly turned into something I couldn't stop doing.
+        </p>
+        <p>
+          Today, every batch is still made by hand, in small quantities, using real ingredients —
+          no preservatives, no shortcuts. Just honest, heartfelt baking that I'm truly proud to share.
+        </p>
+        <a href="#order" class="btn btn-primary">Order Yours Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RECIPES PAGE ===================== -->
+  <section class="recipes-section" id="recipes">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">From My Kitchen</span>
+        <h2 class="section-title">Tried & Tested Recipes</h2>
+        <p class="section-sub">Simple recipes you can recreate at home — with Abha's personal tips.</p>
+      </div>
+
+      <div class="recipes-grid">
+        <!-- Recipe Card 1 -->
+        <div class="recipe-card fade-in">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80"
+                 alt="Brown Butter Chocolate Chip Cookies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Cookies</span>
+            <h3>Brown Butter Choco Chip Cookies</h3>
+            <p>Nutty, caramelised brown butter takes these classic cookies to another level entirely.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+
+        <!-- Recipe Card 2 -->
+        <div class="recipe-card fade-in delay-1">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80"
+                 alt="Eggless Fudge Brownies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Brownies</span>
+            <h3>Eggless Fudge Brownies</h3>
+            <p>Super fudgy, ultra chocolatey brownies — and completely eggless! A crowd-pleaser every time.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+
+        <!-- Recipe Card 3 -->
+        <div class="recipe-card fade-in delay-2">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1590080875851-8a1baeea7bbc?w=500&q=80"
+                 alt="Soft Sugar Cookies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Cookies</span>
+            <h3>Soft Frosted Sugar Cookies</h3>
+            <p>Pillowy soft cookies with a dreamy cream-cheese frosting. Perfect for gifting.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+
+        <!-- Recipe Card 4 -->
+        <div class="recipe-card fade-in">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=500&q=80"
+                 alt="Salted Caramel Brownies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Brownies</span>
+            <h3>Salted Caramel Brownies</h3>
+            <p>Rich chocolate brownies swirled with golden salted caramel. Sweet meets salty — perfection.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+
+        <!-- Recipe Card 5 -->
+        <div class="recipe-card fade-in delay-1">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611293388250-580b08c4a145?w=500&q=80"
+                 alt="Oat Walnut Cookies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Cookies</span>
+            <h3>Oat & Walnut Cookies</h3>
+            <p>Hearty, chewy and wholesome — the guilt-free cookie you'll want every morning.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+
+        <!-- Recipe Card 6 -->
+        <div class="recipe-card fade-in delay-2">
+          <div class="recipe-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80"
+                 alt="Cream Cheese Brownies" />
+          </div>
+          <div class="recipe-body">
+            <span class="recipe-cat">Brownies</span>
+            <h3>Cream Cheese Swirl Brownies</h3>
+            <p>Marbled cream cheese through dark fudge brownies — stunning and absolutely divine.</p>
+            <a href="#" class="btn btn-recipe">View Recipe →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ORDER PAGE ===================== -->
+  <section class="order-section" id="order">
+    <div class="blob blob-3"></div>
+    <div class="container order-inner">
+
+      <!-- Menu -->
+      <div class="menu-col fade-in">
+        <span class="section-tag">Place an Order</span>
+        <h2 class="section-title">What would you like?</h2>
+        <p class="section-sub">All orders are freshly baked to order. Minimum 48-hour notice required.</p>
+
+        <div class="menu-list">
+          <div class="menu-item" data-name="Classic Choco Chip Cookies" data-price="180">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Classic Choco Chip Cookies</span>
+              <span class="menu-item-desc">1 dozen</span>
+            </div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">₹180</span>
+              <div class="qty-control">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-val">0</span>
+                <button class="qty-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-name="Fudge Brownies" data-price="220">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Fudge Brownies</span>
+              <span class="menu-item-desc">6 pieces</span>
+            </div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">₹220</span>
+              <div class="qty-control">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-val">0</span>
+                <button class="qty-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-name="Stuffed Nutella Cookies" data-price="240">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Stuffed Nutella Cookies</span>
+              <span class="menu-item-desc">1 dozen</span>
+            </div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">₹240</span>
+              <div class="qty-control">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-val">0</span>
+                <button class="qty-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-name="Salted Caramel Brownies" data-price="250">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Salted Caramel Brownies</span>
+              <span class="menu-item-desc">6 pieces</span>
+            </div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">₹250</span>
+              <div class="qty-control">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-val">0</span>
+                <button class="qty-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-name="Oat & Walnut Cookies" data-price="160">
+            <div class="menu-item-info">
+              <span class="menu-item-name">Oat &amp; Walnut Cookies</span>
+              <span class="menu-item-desc">1 dozen</span>
+            </div>
+            <div class="menu-item-right">
+              <span class="menu-item-price">₹160</span>
+              <div class="qty-control">
+                <button class="qty-btn minus">−</button>
+                <span class="qty-val">0</span>
+                <button class="qty-btn plus">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-total">
+            <span>Total</span>
+            <span id="order-total-price">₹0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Form -->
+      <div class="form-col fade-in delay-1">
+        <div class="order-form-card">
+          <h3>Your Details</h3>
+
+          <form class="order-form" id="order-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Abha Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required />
+            </div>
+            <div class="form-group">
+              <label for="address">Delivery Address</label>
+              <textarea id="address" rows="3" placeholder="Flat 4B, Sunshine Apartments, Mumbai..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="note">Special Notes (optional)</label>
+              <textarea id="note" rows="2" placeholder="Allergies, custom packaging, gifting note..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Place Order</button>
+
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/919999999999?text=Hi%20Abha!%20I%20would%20like%20to%20place%20an%20order."
+               target="_blank" class="btn btn-whatsapp btn-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Order via WhatsApp
+            </a>
+          </form>
+
+          <div class="order-success" id="order-success">
+            <span class="success-icon">🎉</span>
+            <h3>Order Received!</h3>
+            <p>Thank you! Abha will reach out within 24 hours to confirm your order.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Bake With Abha</span>
+        <p>Small batch. Big love. Baked fresh for you.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#order">Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Get in Touch</h4>
+        <p>📍 Mumbai, Maharashtra</p>
+        <p>📞 +91 99999 99999</p>
+        <p>✉️ hello@bakewithAbha.in</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            @bakewithAbha
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Bake With Abha · Made with 🍪 and lots of love</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
